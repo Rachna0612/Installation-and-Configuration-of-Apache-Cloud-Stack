@@ -1,0 +1,11 @@
+ Apache CloudStack follows a multi-layered, scalable, and modular architecture designed to deliver Infrastructure-as-a-Service (IaaS).
+It provides automated deployment, orchestration, and management of virtualized datacenters. 
+The architecture consists of multiple components that work together to manage compute, storage, and networking resources.
+High-Level Architecture Layers
+
+CloudStack architecture is divided into three logical layers:
+
+Layer	Description
+1. Management Layer	Controls all cloud operations through the CloudStack Management Server.
+2. Orchestration Layer	Coordinates compute, network, and storage resources.
+3. Resource Layer	Actual hypervisor hosts (KVM/Xen/VMware), storage, and networks that run VMs.
